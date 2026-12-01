@@ -10,4 +10,4 @@ Utilizo majoritariamente a linguagem C# em meus estudos e projetos; outra tecnol
 
 Dos meus projetos postados, o meu preferido é o [GerenciadorDeTarefas](https://github.com/luancoelho838/GerenciadorDeTarefas). É um CRUD simples, porém me auxiliou bastante no entendimento de alguns conceitos.
 
-**Meu LinkedIn:** [Luan Coelho](www.linkedin.com/in/luan-coelho-085669173)
+**Meu LinkedIn:** [Luan Coelho](https://www.linkedin.com/in/luan-coelho-085669173)
