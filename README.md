@@ -1,16 +1,13 @@
-## Hi there 👋
+Olá 👋
 
-<!--
-**luancoelho838/luancoelho838** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Me chamo Luan, sou estudante de T.I e moro no Brasil.
 
-Here are some ideas to get you started:
+Atualmente busco aprofundar meus conhecimentos na área.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+O fluxo em meus estudos se inicia pela teoria e posteriormente à aplicação em algum exemplo real.
+
+Utilizo majoritariamente a linguagem C# em meus estudos e projetos; outra tecnologia que utilizo é a linguagem de consulta SQL.
+
+Dos meus projetos postados, o meu preferido é o [GerenciadorDeTarefas](https://github.com/luancoelho838/GerenciadorDeTarefas). É um CRUD simples, porém me auxiliou bastante no entendimento de alguns conceitos.
+
+**Meu LinkedIn:** [Luan Coelho](www.linkedin.com/in/luan-coelho-085669173)
