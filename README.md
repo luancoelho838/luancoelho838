@@ -2,7 +2,7 @@ Olá 👋
 
 Me chamo Luan, sou estudante de T.I e moro no Brasil.
 
-Atualmente busco aprofundar meus conhecimentos na área.
+Atualmente busco minha primeira vaga de emprego na área, além de aprofundar meus conhecimentos.
 
 O fluxo em meus estudos se inicia pela teoria e posteriormente à aplicação em algum exemplo real.
 
